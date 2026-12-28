@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRM Propulse</title>
+<meta name="claude:search" content="CRM comercial privado com fila do dia, pipeline, renovações, vendas, qualificação para reuniões e saneamento da base. Os dados ficam no banco da própria página.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1>CRM Propulse</h1>
+    <div id="live" class="live">Conectando…</div>
+    <label class="who">Quem usa <select id="actor"></select></label>
+    <button id="btnNovo" class="primary">Novo contato</button>
+  </div>
+  <nav id="nav"></nav>
+</header>
+<main id="view"><p class="empty">Carregando os dados…</p></main>
+<div id="drawer" class="drawer" hidden><div class="sheet" id="sheet"></div></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="core.js"></script>
+<script src="views.js"></script>
+<script src="forms.js"></script>
+</body>
+</html>
